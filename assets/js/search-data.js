@@ -94,7 +94,7 @@ ninja.data = [{
           section: "News",},{id: "news-i-will-give-invited-talks-in-the-ieee-power-amp-amp-energy-society-pes-big-data-tutorial-series-and-at-the-2026-ifac-world-congress-workshop-on-contextual-learning-and-control",
           title: 'I will give invited talks in the IEEE Power &amp;amp;amp; Energy Society (PES)...',
           description: "",
-          section: "News",},{id: "news-our-cdc-2026-workshop-control-under-unreliable-predictions-previews-and-contextual-information-and-tutorial-session-learning-adapting-and-certifying-control-policies-in-system-level-coordinates-were-accepted-the-tutorial-paper-and-workshop-website-will-be-updated-soon-see-you-in-honolulu",
+          section: "News",},{id: "news-our-cdc-2026-workshop-control-under-unreliable-predictions-previews-and-contextual-information-and-tutorial-session-learning-adapting-and-certifying-control-policies-in-system-level-coordinates-were-accepted-check-out-the-tutorial-paper",
           title: 'Our CDC 2026 workshop: Control under Unreliable Predictions, Previews, and Contextual Information and...',
           description: "",
           section: "News",},{id: "news-i-m-honored-to-receive-the-2026-uw-amazon-science-hub-robotics-faculty-research-award-as-pi-together-with-co-pi-ashis-banerjee-we-will-develop-scalable-multi-agent-algorithms-that-use-foundation-model-predictions-and-provide-performance-guarantees-even-when-those-predictions-are-unreliable",
