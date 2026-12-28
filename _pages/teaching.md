@@ -11,6 +11,8 @@ nav_order: 4
 
 - **EE/AA/ME 594 — Robust Control** (Fall 2025)
 - **EE 546 — Special Topics in Advanced Control: Learning and Control for Multi-Agent Systems** (Winter 2026)
+- **EE 447 — Control System Analysis I** (Spring 2026)
+- **EE 351 — Energy Systems** (Fall 2026)
 
 ## Outreach and mentoring
 

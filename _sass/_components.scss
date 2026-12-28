@@ -129,6 +129,11 @@ ul.task-list input[type="checkbox"] {
 }
 
 @media (min-width: 576px) {
+  .about-bio {
+    // Keep the text beside the floated profile, even below the contact icons.
+    display: flow-root;
+  }
+
   .profile {
     width: 30%;
 
