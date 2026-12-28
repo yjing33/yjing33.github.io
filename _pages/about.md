@@ -33,7 +33,7 @@ latest_posts:
   limit: 3
 ---
 
-I am an Assistant Professor in the [Department of Electrical and Computer Engineering](https://www.ece.uw.edu/) at the University of Washington. Before joining UW, I held postdoctoral research positions at the University of Illinois Urbana-Champaign and the University of Michigan. I received my Ph.D. in Control and Dynamical Systems from Caltech in 2024. My work has received the Caltech CMS Amori Doctoral Prize, an Amazon AI4Science Fellowship, finalist recognition for the ACM e-Energy Best Paper Award, and an honorable mention for the ACM SIGEnergy Doctoral Dissertation Award.
+I am an Assistant Professor in the [Department of Electrical and Computer Engineering](https://www.ece.uw.edu/) at the University of Washington, and an affiliate faculty member with the [Clean Energy Institute](https://www.cei.washington.edu/). Before joining UW, I held postdoctoral research positions at the University of Illinois Urbana-Champaign and the University of Michigan. I received my Ph.D. in Control and Dynamical Systems from Caltech in 2024. My work has received the Caltech CMS Amori Doctoral Prize, an Amazon AI4Science Fellowship, finalist recognition for the ACM e-Energy Best Paper Award, and an honorable mention for the ACM SIGEnergy Doctoral Dissertation Award.
 
 <!--
  My broader goal is to develop system-level approaches that enable principled architecture design and generalize across applications, with a focus on sustainable energy systems. -->
