@@ -35,9 +35,9 @@ latest_posts:
 
 {% capture paper_awards %}
 <ul class="pl-3 mb-0">
-  <li>ACM e-Energy Best Paper Award (finalist)</li>
+  <li>ACM e-Energy Best Paper Award finalist</li>
   <li>Caltech CMS Amori Doctoral Prize</li>
-  <li>ACM SIGEnergy Doctoral Dissertation Award (honorable mention)</li>
+  <li>ACM SIGEnergy Doctoral Dissertation Award honorable mention</li>
 </ul>
 {% endcapture %}
 
