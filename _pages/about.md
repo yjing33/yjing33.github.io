@@ -17,7 +17,7 @@ profile:
       <a href="mailto:jing5@uw.edu" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
       <a href="https://github.com/yjing33" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
       <a href="https://scholar.google.com/citations?user=akiDVE8AAAAJ" aria-label="Google Scholar"><i class="ai ai-google-scholar"></i></a>
-      <a href="/assets/pdf/jing-yu-resume.pdf" aria-label="Resume"><i class="ai ai-cv"></i></a>
+      <a href="/assets/pdf/jing-yu-cv.pdf" aria-label="Curriculum vitae (PDF)"><i class="ai ai-cv"></i></a>
     </div>
 
 selected_papers: true
@@ -33,12 +33,23 @@ latest_posts:
   limit: 3
 ---
 
-I am an Assistant Professor in the [Department of Electrical and Computer Engineering](https://www.ece.uw.edu/) at the University of Washington, and an affiliate faculty member with the [Clean Energy Institute](https://www.cei.washington.edu/). Before joining UW, I held postdoctoral research positions at the University of Illinois Urbana-Champaign and the University of Michigan. I received my Ph.D. in Control and Dynamical Systems from Caltech in 2024. My work has received the Caltech CMS Amori Doctoral Prize, an Amazon AI4Science Fellowship, finalist recognition for the ACM e-Energy Best Paper Award, and an honorable mention for the ACM SIGEnergy Doctoral Dissertation Award.
+{% capture paper_awards %}
+<ul class="pl-3 mb-0">
+  <li>ACM e-Energy Best Paper Award (finalist)</li>
+  <li>Caltech CMS Amori Doctoral Prize</li>
+  <li>ACM SIGEnergy Doctoral Dissertation Award (honorable mention)</li>
+</ul>
+{% endcapture %}
+
+I am an Assistant Professor in the [Department of Electrical and Computer Engineering](https://www.ece.uw.edu/) at the University of Washington, and an affiliate faculty member with the [Clean Energy Institute](https://www.cei.washington.edu/). I received my Ph.D. in Control and Dynamical Systems from Caltech in 2024. Before joining UW, I held postdoctoral research positions at the University of Illinois Urbana-Champaign and the University of Michigan.
+My research has been recognized through <span tabindex="0" data-toggle="popover" data-placement="top" data-html="true" data-content="{{ paper_awards | strip_newlines | escape }}">paper and dissertation awards</span>,
+as well as honors for interdisciplinary work on <span tabindex="0" data-toggle="popover" data-placement="bottom" data-content="Amazon AI4Science Fellowship">sustainability</span>
+and <span tabindex="0" data-toggle="popover" data-placement="bottom" data-content="Amazon Science Hub Robotics Faculty Research Award">engineering systems</span>.
 
 <!--
  My broader goal is to develop system-level approaches that enable principled architecture design and generalize across applications, with a focus on sustainable energy systems. -->
 
-**Research Themes.** My group develops foundations for online and adaptive learning and control for engineering systems in safety-critical, large-scale, and dynamically changing settings. We study how physical constraints inherent to real systems, including stability, robustness, safety, and communication limitations, shape algorithm design. We also work on system-level optimization for networked control architectures, where communication patterns, contextual information, and controller structure are designed together rather than imposed after the fact. These ideas are motivated by, and tested in, applications such as power grids, building HVAC systems, particle accelerators, and other large-scale cyber-physical systems.
+**Research Themes.** My group develops frameworks that leverage problem-specific structure, physically-grounded assumptions, and automated verification tools to enable the safe and scalable integration of general-purpose AI into physical control systems, such as power grids, robot fleets, and sustainable material design.
 
 <!-- Recent work includes online stabilization of unknown time-varying and networked systems without an a priori stabilizing controller, finite-time online system identification under bounded noise with optimal rates beyond least squares, adaptive prediction-augmented distributed control under unreliable forecasts, and uncertainty-aware online control for sustainable energy systems.  -->
 
