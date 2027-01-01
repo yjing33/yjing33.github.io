@@ -138,6 +138,11 @@ ul.task-list input[type="checkbox"] {
   }
 }
 
+.popover.award-popover {
+  width: max-content;
+  max-width: calc(100% - 1rem);
+}
+
 @media (min-width: 576px) {
   .about-bio {
     // Keep the text beside the floated profile, even below the contact icons.

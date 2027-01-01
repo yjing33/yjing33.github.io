@@ -36,15 +36,15 @@ latest_posts:
 {% capture paper_awards %}
 <ul class="pl-3 mb-0">
   <li>ACM e-Energy Best Paper Award finalist</li>
-  <li>Caltech CMS Amori Doctoral Prize</li>
+  <li>Caltech Amori Doctoral Prize in Computing and Mathematical Sciences</li>
   <li>ACM SIGEnergy Doctoral Dissertation Award honorable mention</li>
 </ul>
 {% endcapture %}
 
 I am an Assistant Professor in the [Department of Electrical and Computer Engineering](https://www.ece.uw.edu/) at the University of Washington, and an affiliate faculty member with the [Clean Energy Institute](https://www.cei.washington.edu/). I received my Ph.D. in Control and Dynamical Systems from Caltech in 2024. Before joining UW, I held postdoctoral research positions at the University of Illinois Urbana-Champaign and the University of Michigan.
-My research has been recognized through <span tabindex="0" data-toggle="popover" data-placement="top" data-html="true" data-content="{{ paper_awards | strip_newlines | escape }}">paper and dissertation awards</span>,
-as well as honors for interdisciplinary work on <span tabindex="0" data-toggle="popover" data-placement="bottom" data-content="Amazon AI4Science Fellowship">sustainability</span>
-and <span tabindex="0" data-toggle="popover" data-placement="bottom" data-content="Amazon Science Hub Robotics Faculty Research Award">engineering systems</span>.
+My research has been recognized through <span tabindex="0" data-toggle="popover" data-custom-class="award-popover" data-placement="top" data-html="true" data-content="{{ paper_awards | strip_newlines | escape }}">paper and dissertation awards</span>,
+as well as honors for interdisciplinary work on <span tabindex="0" data-toggle="popover" data-custom-class="award-popover" data-placement="bottom" data-content="Amazon AI4Science Fellowship">sustainability</span>
+and <span tabindex="0" data-toggle="popover" data-custom-class="award-popover" data-placement="bottom" data-content="Amazon Science Hub Robotics Faculty Research Award">engineering systems</span>.
 
 <!--
  My broader goal is to develop system-level approaches that enable principled architecture design and generalize across applications, with a focus on sustainable energy systems. -->
